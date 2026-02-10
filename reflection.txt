@@ -1,0 +1,4 @@
+Branches are powerful and safe, because when you push to a branch, 
+people can pull from it and test it first before pushing it into production.
+And it prevents problems like pushing bad code into production which could lead
+to the service being down and costing money
